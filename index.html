@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎬 招募熱愛影像的夥伴 - Lumifilm_Studio 招聘</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* --- 基礎設定 --- */
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.8;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px; /* 增加內距讓畫面更舒適 */
+            background-color: white;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            border-radius: 12px;
+        }
+
+        /* --- 標題區 --- */
+        header {
+            text-align: center;
+            padding-bottom: 30px;
+            border-bottom: 3px solid #e0ac2b;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #1a1a1a;
+            margin: 0 0 10px 0;
+            letter-spacing: 1.5px;
+        }
+
+        header p {
+            color: #666;
+            font-weight: 500;
+        }
+        
+        /* --- 標語區 --- */
+        .slogan-section {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 15px 0;
+            background-color: #384259;
+            color: white;
+            border-radius: 8px;
+        }
+
+        .slogan-section p {
+            font-size: 1.2em;
+            font-weight: 500;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        /* --- 內文區 --- */
+        section {
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            color: #e0ac2b;
+            border-left: 6px solid #384259;
+            padding-left: 15px;
+            margin-bottom: 25px;
+            font-size: 1.6em;
+            line-height: 1.4;
+        }
+
+        .story-block {
+            background-color: #f9fbfb;
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #eee;
+        }
+
+        /* --- 關鍵修復：圖片排版 --- */
+        .crew-photos {
+            display: flex;
+            justify-content: center; /* 居中對齊 */
+            gap: 20px; /* 照片間距 */
+            margin: 30px 0;
+            flex-wrap: wrap; /* 手機版自動換行 */
+        }
+
+        .crew-photo-item {
+            flex: 1 1 300px; /* 每個區塊基礎寬度 300px，可伸縮 */
+            background-color: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        /* 強制圖片尺寸一致，解決格式跑掉問題 */
+        .crew-photo-item img {
+            width: 100%;
+            height: 250px; /* 固定高度 */
+            object-fit: cover; /* 保持比例裁切，不變形 */
+            border-radius: 5px;
+            display: block;
+        }
+
+        /* 圖片下方說明文字 */
+        .photo-caption {
+            margin-top: 10px;
+            font-size: 0.9em;
+            color: #555;
+            font-weight: 500;
+        }
+
+        /* --- 技能標籤 --- */
+        .skill-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill-list .skill-tag {
+            background-color: #384259;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.95em;
+            letter-spacing: 0.5px;
+            transition: background-color 0.3s;
+        }
+        
+        .skill-list .skill-tag:hover {
+            background-color: #e0ac2b;
+            color: #1a1a1a;
+            cursor: default;
+        }
+        
+        /* --- 福利清單 --- */
+        .benefits-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .benefits-list li {
+            background-color: white;
+            border-bottom: 1px solid #f0f0f0;
+            padding: 15px 10px;
+            font-size: 1.05em;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .benefits-list li::before {
+            content: "★"; 
+            color: #e0ac2b;
+            font-weight: bold;
+            margin-right: 12px;
+            font-size: 1.2em;
+            line-height: 1.5;
+        }
+
+        /* --- 聯絡區塊 --- */
+        .contact-section {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            color: #e0ac2b;
+            border: none;
+            padding: 0;
+            margin-top: 0;
+            text-align: center;
+        }
+
+        .contact-info {
+            font-size: 1.1em;
+            margin: 20px 0;
+        }
+
+        .contact-info a {
+            color: #e0ac2b;
+            text-decoration: none;
+            border-bottom: 1px dashed #e0ac2b;
+            padding-bottom: 2px;
+            transition: all 0.3s;
+        }
+
+        .contact-info a:hover {
+            background-color: #e0ac2b;
+            color: #1a1a1a;
+            border-bottom: none;
+        }
+
+        /* 手機版微調 */
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+                margin: 20px 10px;
+            }
+            header h1 {
+                font-size: 1.8em;
+            }
+            .crew-photo-item {
+                flex: 1 1 100%; /* 手機版滿寬顯示 */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>【Lumifilm_Studio】<br>熱情招募：尋找熱愛影像的你！</h1>
+            <p>公司負責人：Jammy Wang</p>
+        </header>
+
+        <div class="slogan-section">
+            <p>📽️ 不只是工作，更是對影像藝術的熱愛與投入！</p>
+        </div>
+
+        <section class="introduction-section">
+            <h2>從鏡頭前後，我的影像學習之路</h2>
+            <div class="story-block">
+                <p>大家好，我是 Lumifilm_Studio 的負責人 Jammy Wang。在招募夥伴之前，我想先分享一段我與影像製作的緣分，希望能讓你們更了解我們對「拍片」這件事的看法。</p>
+                
+                <p>在課餘時間，我最喜歡的興趣之一就是參與拍攝。從高中擔任校園電影女主角開始，那次經驗讓我第一次走進鏡頭前，也真正感受到「表演」不只是把台詞背熟而已。後來，我也參與過系上相關研究的拍攝作品。每一次的拍攝都有不同的挑戰，而這些經驗讓我學到很多課堂上學不到的事情。</p>
+
+                <div class="crew-photos">
+                    <div class="crew-photo-item">
+                        <img src="A.jpg" alt="校園拍攝現場">
+                        <div class="photo-caption">校園拍攝現場花絮，學生們正在進行訪談拍攝</div>
+                    </div>
+                    
+                    <div class="crew-photo-item">
+                        <img src="B.jpg" alt="專業器材特寫">
+                        <div class="photo-caption">專業攝影機與場記板特寫鏡頭</div>
+                    </div>
+                </div>
+
+                <p>起初的我以為演戲很簡單，只要記住稿子、照著演就好。但真正開始拍攝後我才發現—**肢體語言在表演中非常重要**。有些厲害的演員甚至可以只靠眼神、姿勢或一個小動作，就傳達出整段情緒與故事。在拍攝現場，很多畫面看起來自然流暢，但其實都是經過一次又一次的調整、討論、重拍才完成的。每次修改、每次重新演繹，都讓我更了解表演是一種需要觀察、理解與投入的藝術。</p>
+            </div>
+        </section>
+
+        <section class="learned-skills">
+            <h2>我們尋找的，是這些「鏡頭外」的能力</h2>
+            <p>透過這些寶貴的拍攝經驗，我領悟到，優秀的影像工作者除了技術，更需要以下特質：</p>
+            <div class="skill-list">
+                <div class="skill-tag">耐心調整與細節觀察力</div>
+                <div class="skill-tag">跨部門的有效溝通</div>
+                <div class="skill-tag">團隊合作精神</div>
+                <div class="skill-tag">面對壓力的重拍能力</div>
+                <div class="skill-tag">對「表演藝術」的熱忱</div>
+            </div>
+        </section>
+
+        <section class="benefits-section">
+            <h2>加入我們，你能獲得什麼？</h2>
+            <ul class="benefits-list">
+                <li>獲得**完整的影像作品主導權**，我們相信你的創意！</li>
+                <li>與**業界頂尖的攝影師/製作人**合作，不斷提升技術視野。</li>
+                <li>**彈性的專案工作時間**，注重成果而非死板的打卡。</li>
+                <li>公司將**大力支持**個人進修與相關課程費用。</li>
+                <li>一個**充滿耐心與熱情**的團隊環境，沒有無謂的內耗與壓力。</li>
+            </ul>
+        </section>
+
+        <section class="contact-section">
+            <h2>立即投遞履歷，開始你的影像之旅</h2>
+            <p>如果您符合以上特質，且對影像製作充滿熱忱，我們誠摯邀請您加入！</p>
+            <div class="contact-info">
+                <p>📧 Email：<a href="mailto:Lumifilm_Studio@gmail.com">Lumifilm_Studio@gmail.com</a></p>
+                <p>📞 電話：0912-345-678</p>
+            </div>
+            <p style="margin-top: 30px; font-size: 0.9em; opacity: 0.8;">[Lumifilm Studio] 期待與您共創精彩畫面！</p>
+        </section>
+
+    </div>
+
+</body>
+</html>
